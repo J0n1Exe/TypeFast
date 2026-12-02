@@ -53,7 +53,7 @@ html {
 /* Trupi i faqes: sfondi, ngjyra e tekstit dhe shkronja bazë */
 body {
   min-height: 100vh; /* trupi zë të paktën gjithë lartësinë e ekranit */
-  display: flex; /* vendos kokën, përmbajtjen dhe fundin njëri pas tjetrit */
+  display: flex; /* vendos kokën dhe përmbajtjen njëra pas tjetrës */
   flex-direction: column; /* në kolonë, nga lart poshtë */
   background-color: var(--bg); /* sfondi i faqes sipas temës */
   color: var(--text); /* ngjyra e tekstit sipas temës */
